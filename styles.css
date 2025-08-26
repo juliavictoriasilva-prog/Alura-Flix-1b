@@ -1,0 +1,11 @@
+header {
+     border-bottom: solid 2px  rgb(201, 113, 113);
+     padding: 20px;
+     font-size: 32px;
+}
+
+body{
+    color: aliceblue;
+    background-color:  rgb(59, 155, 139);
+    margin: 0px;
+}
